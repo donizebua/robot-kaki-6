@@ -120,7 +120,15 @@ Program akan:
 
 ## 4. Troubleshooting
 
-Jika menemukan beberapa masalah dalam 
+Jika menemukan beberapa masalah dalam menjalankan program, mungkin ada kesalahan sebagai berikut:
+
+### a. Alur jalan program
+Program harus dijalankan dengan urutan sebagai berikut:
+1. Buka webots terlebih dahulu, lalu jalankan simulasi. Robot akan mulai berdiri.
+2. Hubungkan ESP32 Transmitter ke laptop, dan pastikan alamat serial bernama '/dev/ttyUSB0'. Jika nama berubah, maka alamat serial harus diubah pada program arduino ide dan python.
+3. Jika esp32 sudah terkoneksi, baru jalankan program send_joystick.py
+
+### b. next troubleshoot --
 
 ---
 
